@@ -1,0 +1,43 @@
+{
+  "info": {
+    "_postman_id": "95f20e1b-e88a-4e64-8549-1f9f7dc513a0",
+    "name": "Investor Upload API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "POST /api/investor/upload",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "x-api-key",
+            "value": "replace-with-guid-from-database"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"metadata\": {\n    \"request_id\": \"INV_UEPL_20260402_001\",\n    \"project_code\": \"UEPL\",\n    \"source_file_name\": \"UEPL_Vikravandi_Monthly_31-03-2026.xlsx\",\n    \"upload_timestamp\": \"2026-04-02T10:30:00\",\n    \"total_records\": 2,\n    \"periods\": [\n      {\n        \"period_flag\": \"Monthly\",\n        \"period\": \"31-03-2026\"\n      }\n    ]\n  },\n  \"data\": [\n    {\n      \"project_code\": \"UEPL\",\n      \"plaza_code\": \"Vikravandi\",\n      \"period_flag\": \"Monthly\",\n      \"period\": \"2026-03-31\",\n      \"line_no\": 3,\n      \"reporting_header\": \"Quarter End\",\n      \"value\": \"30-06-2025\"\n    },\n    {\n      \"project_code\": \"UEPL\",\n      \"plaza_code\": \"Vikravandi\",\n      \"period_flag\": \"Monthly\",\n      \"period\": \"2026-03-31\",\n      \"line_no\": 4,\n      \"reporting_header\": \"Revenue\",\n      \"value\": \"9875.50\"\n    }\n  ]\n}"
+        },
+        "url": {
+          "raw": "https://localhost:5001/api/investor/upload",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "investor",
+            "upload"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
